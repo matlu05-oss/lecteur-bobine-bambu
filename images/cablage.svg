@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 560" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="920" height="560" fill="#ffffff"/>
+  <text x="30" y="46" font-size="26" font-weight="700" fill="#0b0c0e">Câblage — lecteur de bobine Bambu</text>
+  <text x="30" y="74" font-size="15" fill="#22d3ee" font-weight="700">devlabo</text>
+
+  <!-- ESP32 -->
+  <rect x="60" y="120" width="230" height="330" rx="12" fill="#0b0c0e"/>
+  <text x="175" y="150" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">ESP32-C3 SuperMini</text>
+  <!-- PN532 -->
+  <rect x="630" y="120" width="230" height="300" rx="12" fill="#0b0c0e"/>
+  <text x="745" y="150" font-size="17" fill="#ffffff" text-anchor="middle" font-weight="700">PN532 V3 (mode SPI)</text>
+
+  <!-- rangées : esp -> pn -->
+  <g font-size="16" font-weight="700">
+    <!-- 3V3 -->
+    <text x="278" y="195" fill="#ffffff" text-anchor="end">3V3</text>
+    <text x="642" y="195" fill="#ffffff" text-anchor="start">VCC</text>
+    <line x1="290" y1="190" x2="630" y2="190" stroke="#e23b3b" stroke-width="4"/>
+    <!-- GND -->
+    <text x="278" y="235" fill="#ffffff" text-anchor="end">GND</text>
+    <text x="642" y="235" fill="#ffffff" text-anchor="start">GND</text>
+    <line x1="290" y1="230" x2="630" y2="230" stroke="#555" stroke-width="4"/>
+    <!-- SCK 4 -->
+    <text x="278" y="275" fill="#ffffff" text-anchor="end">GPIO4</text>
+    <text x="642" y="275" fill="#ffffff" text-anchor="start">SCK</text>
+    <line x1="290" y1="270" x2="630" y2="270" stroke="#22d3ee" stroke-width="4"/>
+    <!-- MISO 5 -->
+    <text x="278" y="315" fill="#ffffff" text-anchor="end">GPIO5</text>
+    <text x="642" y="315" fill="#ffffff" text-anchor="start">MISO</text>
+    <line x1="290" y1="310" x2="630" y2="310" stroke="#22d3ee" stroke-width="4"/>
+    <!-- MOSI 6 -->
+    <text x="278" y="355" fill="#ffffff" text-anchor="end">GPIO6</text>
+    <text x="642" y="355" fill="#ffffff" text-anchor="start">MOSI</text>
+    <line x1="290" y1="350" x2="630" y2="350" stroke="#22d3ee" stroke-width="4"/>
+    <!-- SS 7 -->
+    <text x="278" y="395" fill="#ffffff" text-anchor="end">GPIO7</text>
+    <text x="642" y="395" fill="#ffffff" text-anchor="start">SS (SSEL)</text>
+    <line x1="290" y1="390" x2="630" y2="390" stroke="#22d3ee" stroke-width="4"/>
+  </g>
+
+  <!-- LED WS2812 -->
+  <rect x="340" y="430" width="240" height="100" rx="12" fill="#f3f5f2" stroke="#0b0c0e" stroke-width="2"/>
+  <text x="460" y="458" font-size="15" fill="#0b0c0e" text-anchor="middle" font-weight="700">LED WS2812 (facultative)</text>
+  <text x="460" y="484" font-size="14" fill="#0b0c0e" text-anchor="middle">DIN → GPIO10</text>
+  <text x="460" y="506" font-size="14" fill="#0b0c0e" text-anchor="middle">+ → 3V3 &#160;&#160;&#160; − → GND</text>
+  <line x1="175" y1="415" x2="175" y2="430" stroke="#0b0c0e" stroke-width="2"/>
+  <text x="130" y="425" font-size="12" fill="#0b0c0e">GPIO10</text>
+
+  <!-- note interrupteurs -->
+  <rect x="630" y="440" width="260" height="70" rx="10" fill="#fff6e8" stroke="#d9822b" stroke-width="2"/>
+  <text x="645" y="466" font-size="13" fill="#9a4f00" font-weight="700">Interrupteurs du PN532 → SPI :</text>
+  <text x="645" y="488" font-size="13" fill="#9a4f00">inter 1 = 0 &#160;&#160; inter 2 = 1</text>
+  <text x="645" y="504" font-size="11" fill="#9a4f00">(rebrancher le module après)</text>
+</svg>
