@@ -29,17 +29,17 @@ Dans cette version, les infos sortent sur le **port série** de la carte. C'est 
 
 ## Matériel
 
-| Pièce | Détail |
-|---|---|
-| **ESP32-C3 SuperMini** | la petite carte qui fait tout le travail |
-| **Module PN532 V3** | le lecteur NFC (à mettre en mode SPI) |
-| **LED WS2812** *(facultative)* | pour l'indicateur de couleur (bleu/jaune/vert/rouge) |
-| Câble **USB-C** | alimentation + programmation |
-| Quelques **fils Dupont** femelle-femelle | pour relier les deux cartes |
-| Une **bobine Bambu Lab** | pour tester |
+| Pièce | Détail | Exemple (Amazon.fr) |
+|---|---|---|
+| **ESP32-C3 SuperMini** | la petite carte qui fait tout le travail | [B0HP3QZZBG](https://www.amazon.fr/dp/B0HP3QZZBG) |
+| **Module PN532 V3** | le lecteur NFC (à mettre en mode SPI) | [B0CJHVBNMS](https://www.amazon.fr/dp/B0CJHVBNMS) |
+| **LED WS2812** *(facultative)* | l'indicateur de couleur (bleu/jaune/vert/rouge) | [B088K8DVMQ](https://www.amazon.fr/dp/B088K8DVMQ) |
+| Câble **USB-C** | alimentation + programmation | — |
+| Quelques **fils Dupont** femelle-femelle | pour relier les deux cartes | — |
+| Une **bobine Bambu Lab** | pour tester | — |
 
-On trouve l'ESP32-C3 SuperMini et le PN532 chez les boutiques de composants habituelles
-(AliExpress, Amazon…). N'importe quel PN532 « V3 » avec interrupteurs convient.
+Les liens ci-dessus sont des exemples ; n'importe quel ESP32-C3 SuperMini, PN532 « V3 » (avec
+interrupteurs) et LED WS2812 font l'affaire, chez AliExpress, Amazon ou ta boutique habituelle.
 
 ## 1. Imprimer le socle
 
