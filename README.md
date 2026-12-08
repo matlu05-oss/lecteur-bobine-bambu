@@ -13,6 +13,10 @@
   <img src="socle/apercu.png" alt="Le socle imprimé en 3D" width="520">
 </p>
 
+<p align="center">
+  <strong>Fichiers à imprimer avec les profils Bambu Studio : <a href="https://makerworld.com/models/3776629-bambu-lab-spool-reader-nfc-stand-devlabo">le modèle sur MakerWorld</a></strong>
+</p>
+
 ---
 
 ## Ce que ça fait
@@ -43,7 +47,10 @@ interrupteurs) et LED WS2812 font l'affaire, chez AliExpress, Amazon ou ta bouti
 
 ## 1. Imprimer le socle
 
-Dans le dossier [`socle/`](socle/) :
+Le plus simple : télécharge le projet prêt à imprimer sur **[MakerWorld](https://makerworld.com/models/3776629-bambu-lab-spool-reader-nfc-stand-devlabo)**
+(3 plateaux, réglages déjà faits, s'ouvre directement dans Bambu Studio).
+
+Sinon, dans le dossier [`socle/`](socle/) :
 
 - `socle.stl`, `epaulement.stl`, `couvercle.stl` — les 3 pièces, **déjà orientées, à imprimer telles quelles, sans support** (PLA, 0,2 mm, ça suffit) ;
 - `socle-nfc.scad` — la **source paramétrable** (OpenSCAD) si tu veux ajuster quelque chose.
